@@ -1,0 +1,1 @@
+import React from 'react';import {Link} from 'react-router-dom';export default function NotFound(){return <main className="empty page"><h1>That page wandered off.</h1><p>Let's get you back to finding your place.</p><Link className="btn btn-dark" to="/">Back home</Link></main>}
